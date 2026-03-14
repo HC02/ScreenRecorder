@@ -3,28 +3,29 @@ Screen Recorder — PyQt6 UI
 Features: Start/Stop, naming, folder selection, region selection
 """
 
-import sys
-import os
-os.environ["QT_LOGGING_RULES"] = "qt.qpa.window=false"
-import cv2
-import numpy as np
-import pyautogui
 import math
+import os
+import sys
 import threading
 import time
 from datetime import datetime
 
+os.environ["QT_LOGGING_RULES"] = "qt.qpa.window=false"
+
+import cv2
+import numpy as np
+import pyautogui
+
 from PyQt6.QtWidgets import (
     QApplication, QMainWindow, QWidget, QVBoxLayout, QHBoxLayout,
-    QPushButton, QLabel, QLineEdit, QFileDialog, QRubberBand,
-    QSizePolicy, QFrame, QProgressBar, QSystemTrayIcon, QMenu
+    QPushButton, QLabel, QLineEdit, QFileDialog, QFrame,
 )
 from PyQt6.QtCore import (
-    Qt, QTimer, QRect, QSize, QPoint, pyqtSignal, QObject, QThread
+    Qt, QTimer, QRect, QPoint, pyqtSignal, QObject,
 )
 from PyQt6.QtGui import (
-    QColor, QPalette, QFont, QIcon, QPainter, QPen, QScreen,
-    QPixmap, QCursor, QAction, QRadialGradient, QPainterPath, QBrush
+    QColor, QPalette, QFont, QPainter, QPen,
+    QCursor, QRadialGradient, QPainterPath, QBrush,
 )
 
 
