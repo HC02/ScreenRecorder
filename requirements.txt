@@ -1,0 +1,7 @@
+opencv-python==4.13.0.92
+pyautogui==0.9.54
+numpy==2.4.3
+Pillow==12.1.1
+PyQt6==6.9.0
+PyQt6-Qt6==6.9.0
+pyinstaller==6.14.1
