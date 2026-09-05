@@ -22,10 +22,17 @@ if exist dist rmdir /s /q dist
 
 echo.
 echo  [3/4] Building executable with PyInstaller...
+REM  --collect-all imageio_ffmpeg bundles the static ffmpeg used to mux the
+REM  audio track, soundcard ships cffi glue PyInstaller cannot find on its
+REM  own, and QtMultimedia drives the microphone.
 pyinstaller ^
   --onefile ^
   --windowed ^
   --name "%APP_NAME%" ^
+  --collect-all imageio_ffmpeg ^
+  --collect-all soundcard ^
+  --collect-submodules mss ^
+  --hidden-import PyQt6.QtMultimedia ^
   screen_recorder.py
 
 echo.

@@ -27,7 +27,7 @@ uv pip install -r requirements.txt
 
 echo.
 echo  [4/4] Verifying installation...
-.venv\Scripts\python.exe -c "import cv2, PyQt6, pyautogui, numpy; print('  All packages installed successfully!')"
+.venv\Scripts\python.exe -c "import cv2, numpy, mss, soundcard, imageio_ffmpeg; from PyQt6.QtMultimedia import QAudioSource; print('  All packages installed successfully!')"
 
 echo.
 echo  Setup complete! To run the app:

@@ -1,7 +1,22 @@
-opencv-python==4.13.0.92
-pyautogui==0.9.54
-numpy==2.4.3
-Pillow==12.1.1
+# UI
 PyQt6==6.9.0
 PyQt6-Qt6==6.9.0
+
+# Screen capture
+mss==10.2.0
+pyautogui==0.9.54
+Pillow==12.1.1
+
+# Video encoding / frame handling
+opencv-python==4.13.0.92
+numpy==2.4.3
+
+# Audio: microphone comes from PyQt6's QtMultimedia; system-sound loopback
+# needs WASAPI, which Qt does not expose on Windows.
+soundcard==0.4.6
+
+# Muxing the audio track into the MP4 (bundles a static ffmpeg binary)
+imageio-ffmpeg==0.6.0
+
+# Packaging
 pyinstaller==6.14.1
