@@ -110,6 +110,14 @@ instead of failing.
 
 ---
 
+## Roadmap
+
+Planned features and their implementation notes live in [ROADMAP.md](ROADMAP.md):
+speech-to-subtitle, a floating circular camera view, and scheduled recording
+(start delay plus fixed duration).
+
+---
+
 ## License
 
 [MIT](LICENSE)
